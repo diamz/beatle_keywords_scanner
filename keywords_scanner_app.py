@@ -50,8 +50,8 @@ def safe_json_load(x, fallback):
 # Streamlit app
 # --------------------------
 
-st.set_page_config(page_title="Beetle Keyword Matcher", layout="wide")
-st.title("🐞🧩 Beetle Keyword Matcher")
+st.set_page_config(page_title="Beetle Keyword Scanner", layout="wide")
+st.title("🐞🧩 Beetle Keyword Scanner")
 
 st.write("Upload two files:")
 st.markdown("""
@@ -159,3 +159,4 @@ if file1 and file2:
         final_tab.to_excel(writer, index=False)
     with open(excel_file, "rb") as f:
         st.download_button("📊 Download as Excel", data=f, file_name="matched_keywords.xlsx", mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+
